@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body id="body">
+    <h1 id="h1">
+
+    </h1>
+    <button id="night" onclick="night3()">night</button>
+    <button id="morning" onclick="morning1()">morning</button>
+   <center>
+        <p id="para" style="font-size: 600%;">
+
+    </p>
+
+   </center>
+
+<script>
+    var body=document.getElementById("body")
+     var h1=document.getElementById("h1")
+     var p=document.getElementById("para")
+
+
+     function night3(){
+        body.style.backgroundColor="black"
+        h1.style.color="white"
+        h1.innerHTML="night screen"
+        p.innerHTML="good night"
+        p.style.color="white"
+        night.style.backgroundColor="white"
+        night.style.color="black"
+        morning.style.backgroundColor="white"
+        morning.style.color="black"
+        
+
+     }
+
+     function morning1(){
+        body.style.backgroundColor="white"
+        h1.style.color="black"
+        h1.innerHTML="morning screen"
+        p.innerHTML="good morning"
+        p.style.color="black"
+        night.style.backgroundColor="black"
+        night.style.color="white"
+        morning.style.backgroundColor="black"
+        morning.style.color="white"
+
+     }
+
+
+</script>
+</body>
+</html>
